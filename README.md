@@ -3,6 +3,16 @@
 
 An interactive web-based prototype for the statistical analysis of sensor accuracy and measurement errors using real-world air-quality data.
 
+
+## Live Demo
+
+[Launch SensorLab](https://sensorlab-six.vercel.app/)
+
+The interactive website is deployed on Vercel and
+can be accessed directly through a web browser.
+No installation is required.
+
+
 ## Academic Project Details
 
 - Institution: Techno Main Salt Lake
@@ -105,16 +115,6 @@ The Compare All Models option allows simultaneous comparison of predictions from
     └── research/
         └── Air_Quality_Project_Source_Code.ipynb
 
-## How to Run Locally
-
-1. Download or clone the repository.
-2. Open the project folder in Visual Studio Code.
-3. Open index.html using Live Server.
-
-Alternatively, open index.html directly in a web browser.
-
-No backend server or Python installation is required
-to use the website.
 
 ## Research Implementation
 
@@ -155,3 +155,10 @@ SensorLab demonstrates the practical application
 of probability, statistics and machine learning
 in evaluating sensor performance, understanding
 measurement errors and improving sensor calibration.
+
+
+## Project Resources
+
+- [Complete Project Report (PDF)](docs/Probability_and_Statistics_Project_Report_CSE_AIML_Sec_C.pdf)
+- [Original Python Source Code](research/Air_Quality_Project_Source_Code.ipynb)
+- [UCI Air Quality Dataset](https://archive.ics.uci.edu/dataset/360/air+quality)
