@@ -1,0 +1,21 @@
+# Unrelated automatically generated files
+.github/
+
+# VS Code settings
+.vscode/
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# Vercel local configuration
+.vercel/
+
+# Operating system files
+.DS_Store
+Thumbs.db
